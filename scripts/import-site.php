@@ -69,7 +69,7 @@ $about_id = matrixprint_upsert_page(
 $contact_id = matrixprint_upsert_page(
     'kontakt',
     'Kontakt',
-    "<!-- wp:paragraph -->\n<p>Kontakt podaci firme MATRIX PRINT DOO — telefon, adresa, PIB i e-mail — nisu navedeni u briefu i zato nisu uneti na sajt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ova stranica je spremna za dopunu kada podaci budu dostavljeni.</p>\n<!-- /wp:paragraph -->"
+    "<!-- wp:paragraph -->\n<p>Kontakt podaci firme MATRIX PRINT DOO biće objavljeni na ovoj stranici.</p>\n<!-- /wp:paragraph -->"
 );
 
 $shop_id = 0;
