@@ -1,0 +1,118 @@
+{
+  "source": "https://smesko.rs",
+  "collected": "2027-01-01",
+  "currency": "EUR",
+  "note": "Cene, nazivi i opisi preuzeti sa javnih stranica kataloga smesko.rs. Slike su javno dostupne fotografije proizvoda sa istog kataloga.",
+  "products": [
+    {
+      "sku": "34.779",
+      "name": "DECOR",
+      "price": "10.90",
+      "short_description": "Papir za pakovanje i zaštitu proizvoda, 1.8 kg",
+      "description": "DECOR je papir za zaštitu i vizuelno dopunjavanje proizvoda u poklon pakovanjima. Namenjen je popunjavanju prostora unutar kutija, kako bi se sadržaj stabilizovao, zaštitio od pomeranja i istovremeno dobio uredan izgled prilikom otvaranja. Papir dolazi ravan u pakovanju ukupne težine 1,8 kg.",
+      "category": "Kancelarija",
+      "image": "decor.jpg",
+      "source_url": "https://smesko.rs/model/decor-papir-za-pakovanje-i-zastitu-proizvoda-1-8-kg-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/09/34779_000.jpg"
+    },
+    {
+      "sku": "54.031",
+      "name": "FORZA",
+      "price": "2.29",
+      "short_description": "Kačket sa 5 panela, metalna kopča",
+      "description": "Kačket FORZA sa pet panela izrađen je od 100% pamuka i namenjen svakodnevnoj i promotivnoj upotrebi. Lagano brušeni keper, metalna kopča za podešavanje obima i ventilacioni otvori. Obim 58 cm. Proizvod poseduje Oeko-Tex sertifikat.",
+      "category": "Tekstil",
+      "image": "forza.jpg",
+      "source_url": "https://smesko.rs/model/forza-kacket-sa-5-panela-metalna-kopca-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/11/54031_000.jpg"
+    },
+    {
+      "sku": "58.156",
+      "name": "URBAN FORCE",
+      "price": "39.99",
+      "short_description": "Plitke radne patike, OB SR E WPA",
+      "description": "Radna cipela URBAN FORCE namenjena je korisnicima kojima nije potrebna zaštitna kapa za prste, ali su važni stabilnost, lakoća i sigurno kretanje. Sertifikovana prema EN ISO 20347:2022+A1:2024, nivo zaštite OB SR E WPA. Veličine 36–48. Brend: Tekton Pro.",
+      "category": "Radna oprema",
+      "image": "urban-force.jpg",
+      "source_url": "https://smesko.rs/model/urban-force-plitke-radne-patike-ob-sr-e-wpa-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2026/09/58156_000.jpg"
+    },
+    {
+      "sku": "52.046",
+      "name": "BIG HOODY",
+      "price": "14.99",
+      "short_description": "Široka dukserica sa kapuljačom od organskog pamuka, 300 g/m2",
+      "description": "Dukserica sa kapuljačom BIG HOODY je širokog, oversize kroja. Sastav: 85% organski pamuk i 15% reciklirani poliester. Gramatura 300 g/m², troslojni flis. Unisex model sa kapuljačom, elastičnim ranflama i tear-off etiketom. Sertifikati: Oeko-Tex, GOTS, GRS.",
+      "category": "Tekstil",
+      "image": "big-hoody.jpg",
+      "source_url": "https://smesko.rs/model/big-hoody-siroka-dukserica-sa-kapuljacom-od-organskog-pamuka-300-g-m2-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/12/52046_000.jpg"
+    },
+    {
+      "sku": "38.226",
+      "name": "SINCLAIR",
+      "price": "5.99",
+      "short_description": "Bežične stereo slušalice",
+      "description": "SINCLAIR su bežične stereo slušalice iz promo segmenta. Kućište za punjenje ima bateriju 200 mAh, svaka slušalica 30 mAh, do 5 sati reprodukcije, punjenje 1,5 sat, mikrofon po slušalici. Poklon pakovanje. Boja: bela.",
+      "category": "Tehnologija",
+      "image": "sinclair.jpg",
+      "source_url": "https://smesko.rs/model/sinclair-bezicne-stereo-slusalice-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2026/09/38226_000.jpg"
+    },
+    {
+      "sku": "34.780",
+      "name": "WISH",
+      "price": "2.65",
+      "short_description": "Jastuk sa sublimacionom jastučnicom",
+      "description": "WISH je jastuk sa jastučnicom od poliestera koja se skida i pogodna je za sublimacionu štampu. Jastučnica je vodootporna. Dimenzija 40 x 40 cm. Boja: bela.",
+      "category": "Kućni setovi",
+      "image": "wish.jpg",
+      "source_url": "https://smesko.rs/model/wish-jastuk-sa-sublimacionom-jastucnicom-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/09/34780_000.jpg"
+    },
+    {
+      "sku": "41.256",
+      "name": "CAMELOT",
+      "price": "3.99",
+      "short_description": "Boca za vodu, 700 ml",
+      "description": "CAMELOT je boca za vodu od nerđajućeg čelika SS304, kapaciteta 700 ml, sa brušenom metalik završnom obradom i silikonskom navlakom. Jednostruki zid. Poklon pakovanje u kraft kutiji. Dimenzija Ø 7.2 x 19.8 cm.",
+      "category": "Kućni setovi",
+      "image": "camelot.jpg",
+      "source_url": "https://smesko.rs/model/camelot-boca-za-vodu-700-ml-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2026/09/41256_000.jpg"
+    },
+    {
+      "sku": "41.241",
+      "name": "FLOW RPET",
+      "price": "1.19",
+      "short_description": "Boca za vodu, 500 ml",
+      "description": "FLOW RPET boca kapaciteta 500 ml izrađena je od RPET plastike dobijene reciklažom. Sjajna završna obrada, plastični vodonepropusan čep. Dimenzija Ø 6.4 x 19.5 cm. Nije pogodno za mašinu za sudove ni mikrotalasnu pećnicu.",
+      "category": "Kućni setovi",
+      "image": "flow-rpet.jpg",
+      "source_url": "https://smesko.rs/model/flow-rpet-boca-za-vodu-500-ml-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/09/41241_000.jpg"
+    },
+    {
+      "sku": "32.363",
+      "name": "SONDER",
+      "price": "0.95",
+      "short_description": "Otvarač za flaše, 4/1",
+      "description": "SONDER višenamenski otvarač objedinjuje otvarač za flaše, otvarač za čepove, nož i otvarač za vino. Alatke su od nerđajućeg čelika, drška od plastike. Sklopivi mehanizam. Dimenzija 13.5 x 2 x 1 cm. Poklon pakovanje.",
+      "category": "Kućni setovi",
+      "image": "sonder.jpg",
+      "source_url": "https://smesko.rs/model/sonder-otvarac-za-flase-4-1-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2026/01/32363_000.jpg"
+    },
+    {
+      "sku": "32.358",
+      "name": "GARFIELD 22",
+      "price": "1.49",
+      "short_description": "Činija za kućne ljubimce, 400 ml",
+      "description": "GARFIELD 22 je posuda za kućne ljubimce kapaciteta 400 ml, izrađena od nerđajućeg čelika, sa dnom obloženim gumom protiv klizanja. Dimenzija 16 x 21.4 x 5 cm.",
+      "category": "Kućni setovi",
+      "image": "garfield-22.jpg",
+      "source_url": "https://smesko.rs/model/garfield-22-cinija-za-kucne-ljubimce-400-ml-sr/",
+      "image_url": "https://smesko.rs/wp-content/uploads/2025/12/32358_000.jpg"
+    }
+  ]
+}
