@@ -1,0 +1,15 @@
+# WordPress core and generated runtime (downloaded by scripts/setup.sh)
+/wordpress/
+/.local/
+/vendor/
+
+# Secrets and local environment
+wp-config.php
+.env
+*.sql
+*.sql.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
